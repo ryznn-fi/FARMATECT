@@ -1,0 +1,16 @@
+# Computer Vision, Object Detection & OCR
+opencv-python
+numpy
+ultralytics
+rapidocr-onnxruntime
+onnxruntime
+
+# Audio & Text-to-Speech (TTS)
+pygame
+gTTS
+pyttsx3
+pywin32; sys_platform == "win32"
+
+# HTTP API & Environment Config
+requests
+python-dotenv
